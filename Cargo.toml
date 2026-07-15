@@ -1,0 +1,17 @@
+[package]
+name = "uefi-protocol-lister"
+version = "0.1.0"
+edition = "2021"
+description = "UEFI app that probes for a set of protocols and prints whether each is present"
+
+[[bin]]
+name = "uefi-protocol-lister"
+path = "src/main.rs"
+
+[dependencies]
+uefi = { version = "0.39.0", features = ["logger", "panic_handler", "global_allocator", "alloc"] }
+log = "0.4"
+
+[profile.release]
+opt-level = "s"
+lto = true

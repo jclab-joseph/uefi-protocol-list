@@ -1,0 +1,3 @@
+# Build for the UEFI target by default so `cargo build` / `make` just work.
+[build]
+target = "x86_64-unknown-uefi"
